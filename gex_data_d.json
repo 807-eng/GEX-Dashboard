@@ -463,6 +463,28 @@
         "mp": 724.0,
         "cw": 730.0,
         "pw": 705.0
+      },
+      {
+        "time": "09:31",
+        "spot": 709.18,
+        "gex_display": -593.4,
+        "gex_unit": "M",
+        "gex_at": 705.0,
+        "gex2_display": -454.4,
+        "gex2_unit": "M",
+        "gex2_at": 710.0,
+        "gex3_display": -327.6,
+        "gex3_unit": "M",
+        "gex3_at": 715.0,
+        "net_gamma_display": -2.8,
+        "net_gamma_unit": "B",
+        "call_gamma_display": 362.0,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -3.2,
+        "put_gamma_unit": "B",
+        "mp": 724.0,
+        "cw": 730.0,
+        "pw": 705.0
       }
     ],
     "QQQ": [
@@ -925,6 +947,28 @@
         "put_gamma_display": -1.4,
         "put_gamma_unit": "B",
         "mp": 651.0,
+        "cw": 660.0,
+        "pw": 637.0
+      },
+      {
+        "time": "09:31",
+        "spot": 639.26,
+        "gex_display": -270.0,
+        "gex_unit": "M",
+        "gex_at": 637.0,
+        "gex2_display": -137.9,
+        "gex2_unit": "M",
+        "gex2_at": 640.0,
+        "gex3_display": -106.6,
+        "gex3_unit": "M",
+        "gex3_at": 638.0,
+        "net_gamma_display": -1.0,
+        "net_gamma_unit": "B",
+        "call_gamma_display": 337.5,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -1.4,
+        "put_gamma_unit": "B",
+        "mp": 646.0,
         "cw": 660.0,
         "pw": 637.0
       }
@@ -1390,6 +1434,28 @@
         "put_gamma_unit": "M",
         "mp": 271.0,
         "cw": 271.0,
+        "pw": 266.0
+      },
+      {
+        "time": "09:31",
+        "spot": 266.36,
+        "gex_display": -219.4,
+        "gex_unit": "M",
+        "gex_at": 266.0,
+        "gex2_display": -146.1,
+        "gex2_unit": "M",
+        "gex2_at": 268.0,
+        "gex3_display": -115.4,
+        "gex3_unit": "M",
+        "gex3_at": 269.0,
+        "net_gamma_display": -607.5,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 28.2,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -635.7,
+        "put_gamma_unit": "M",
+        "mp": 261.0,
+        "cw": 272.0,
         "pw": 266.0
       }
     ]
