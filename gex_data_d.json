@@ -199,6 +199,28 @@
         "mp": 727.0,
         "cw": 730.0,
         "pw": 726.0
+      },
+      {
+        "time": "07:31",
+        "spot": 730.68,
+        "gex_display": 503.1,
+        "gex_unit": "M",
+        "gex_at": 730.0,
+        "gex2_display": 484.7,
+        "gex2_unit": "M",
+        "gex2_at": 729.0,
+        "gex3_display": 329.8,
+        "gex3_unit": "M",
+        "gex3_at": 735.0,
+        "net_gamma_display": 2.8,
+        "net_gamma_unit": "B",
+        "call_gamma_display": 4.2,
+        "call_gamma_unit": "B",
+        "put_gamma_display": -1.3,
+        "put_gamma_unit": "B",
+        "mp": 727.0,
+        "cw": 730.0,
+        "pw": 726.0
       }
     ],
     "QQQ": [
@@ -399,6 +421,28 @@
         "mp": 676.0,
         "cw": 670.0,
         "pw": 674.0
+      },
+      {
+        "time": "07:31",
+        "spot": 674.8,
+        "gex_display": -115.1,
+        "gex_unit": "M",
+        "gex_at": 663.0,
+        "gex2_display": 45.0,
+        "gex2_unit": "M",
+        "gex2_at": 677.0,
+        "gex3_display": -34.9,
+        "gex3_unit": "M",
+        "gex3_at": 673.0,
+        "net_gamma_display": -16.1,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 393.0,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -409.1,
+        "put_gamma_unit": "M",
+        "mp": 675.0,
+        "cw": 677.0,
+        "pw": 663.0
       }
     ],
     "IWM": [
@@ -599,6 +643,28 @@
         "mp": 268.0,
         "cw": 268.0,
         "pw": 265.0
+      },
+      {
+        "time": "07:31",
+        "spot": 266.46,
+        "gex_display": -24.6,
+        "gex_unit": "M",
+        "gex_at": 267.0,
+        "gex2_display": 23.9,
+        "gex2_unit": "M",
+        "gex2_at": 268.0,
+        "gex3_display": -20.7,
+        "gex3_unit": "M",
+        "gex3_at": 265.0,
+        "net_gamma_display": -39.4,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 128.9,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -168.4,
+        "put_gamma_unit": "M",
+        "mp": 268.0,
+        "cw": 268.0,
+        "pw": 267.0
       }
     ]
   }
