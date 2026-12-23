@@ -23,6 +23,28 @@
         "mp": 735.0,
         "cw": 740.0,
         "pw": 730.0
+      },
+      {
+        "time": "06:11",
+        "spot": 735.03,
+        "gex_display": 27.3,
+        "gex_unit": "M",
+        "gex_at": 740.0,
+        "gex2_display": 23.9,
+        "gex2_unit": "M",
+        "gex2_at": 735.0,
+        "gex3_display": -9.2,
+        "gex3_unit": "M",
+        "gex3_at": 730.0,
+        "net_gamma_display": 20.1,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 71.1,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -51.0,
+        "put_gamma_unit": "M",
+        "mp": 735.0,
+        "cw": 740.0,
+        "pw": 730.0
       }
     ],
     "MU": [
@@ -47,6 +69,52 @@
         "mp": 770.0,
         "cw": 800.0,
         "pw": 750.0
+      },
+      {
+        "time": "06:11",
+        "spot": 762.9,
+        "gex_display": -31.2,
+        "gex_unit": "M",
+        "gex_at": 750.0,
+        "gex2_display": 20.1,
+        "gex2_unit": "M",
+        "gex2_at": 800.0,
+        "gex3_display": -15.5,
+        "gex3_unit": "M",
+        "gex3_at": 760.0,
+        "net_gamma_display": -44.1,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 112.1,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -156.3,
+        "put_gamma_unit": "M",
+        "mp": 775.0,
+        "cw": 800.0,
+        "pw": 750.0
+      }
+    ],
+    "GOOGL": [
+      {
+        "time": "06:11",
+        "spot": 290.13,
+        "gex_display": 28.5,
+        "gex_unit": "M",
+        "gex_at": 290.0,
+        "gex2_display": 9.9,
+        "gex2_unit": "M",
+        "gex2_at": 300.0,
+        "gex3_display": -9.8,
+        "gex3_unit": "M",
+        "gex3_at": 285.0,
+        "net_gamma_display": 28.6,
+        "net_gamma_unit": "M",
+        "call_gamma_display": 38.4,
+        "call_gamma_unit": "M",
+        "put_gamma_display": -9.8,
+        "put_gamma_unit": "M",
+        "mp": 290.0,
+        "cw": 290.0,
+        "pw": 285.0
       }
     ]
   }
